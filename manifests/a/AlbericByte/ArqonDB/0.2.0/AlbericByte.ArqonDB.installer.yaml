@@ -1,0 +1,9 @@
+PackageIdentifier: AlbericByte.ArqonDB
+PackageVersion: 0.2.0
+InstallerType: msi
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/AlbericByte/arqondb/releases/download/v0.2.0/arqondb-0.2.0-windows-amd64.msi
+    InstallerSha256: 7511AD837A96E8A150EF21F1DC463F8809876F49B940A91C6169C45F5FB9287C
+ManifestType: installer
+ManifestVersion: 1.6.0
